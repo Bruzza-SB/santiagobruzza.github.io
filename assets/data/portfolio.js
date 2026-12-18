@@ -14,7 +14,7 @@ window.PORTFOLIO = {
 	profile: {
 		name: "Santiago Bruzza",
 		role: "Senior Data Scientist",
-		pitch: "Industrial engineer turned data scientist. For 6+ years I have built ML models, NLP pipelines and LLM agents that run in production, in telecom, fintech and consulting.",
+		pitch: "Senior Data Scientist and Industrial Engineer with 6+ years of experience shipping AI agents, LLM-powered workflows and ML models to production in telecom and fintech.",
 		email: "bruzza.sb@gmail.com",
 		phone: "+54 9 11 5975 9988",
 		whatsapp: "https://wa.me/5491159759988",
@@ -57,6 +57,7 @@ window.PORTFOLIO = {
 		bigquery: { n: "BigQuery", i: "googlebigquery" },
 		openai: { n: "OpenAI API", i: "sparkles" },
 		claude: { n: "Claude API", i: "claude" },
+		github: { n: "GitHub", i: "github-mark" },
 		langchain: { n: "LangChain", i: "langchain" },
 		ollama: { n: "Ollama", i: "ollama" },
 		huggingface: { n: "Hugging Face", i: "huggingface" },

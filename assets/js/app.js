@@ -50,7 +50,7 @@
 		$("#top-contact").href = `mailto:${pr.email}`;
 
 		/* Tool logos placed around the portrait */
-		const ring = ["gemini", "python", "bigquery", "databricks", "nextjs", "huggingface", "sklearn", "claude"];
+		const ring = ["python", "sql", "claude", "gemini", "sklearn", "databricks", "gcp", "github"];
 		$("#orbit").insertAdjacentHTML("beforeend", ring.map((id, k) => {
 			const a = (k / ring.length) * Math.PI * 2 - Math.PI / 2;
 			return `<span class="orbit-logo" style="--x:${(50 + 50 * Math.cos(a)).toFixed(2)}%;--y:${(50 + 50 * Math.sin(a)).toFixed(2)}%">${logo(id)}</span>`;
