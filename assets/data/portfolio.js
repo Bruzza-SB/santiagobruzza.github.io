@@ -195,9 +195,9 @@ window.PORTFOLIO = {
 			kpi: { v: "1.86 d", l: "mean absolute error" },
 			logos: ["python", "lightgbm", "optuna", "sklearn", "databricks", "metabase"],
 			car: {
-				c: ["~80% of statements are paid on time", "Late payers were only known after the due date", "Collections goal: recover 97% of the month's debt"],
+				c: ["~20% of statements are paid late", "The collections team took action after the due date.", "Collections goal: recover 97% of the month's debt"],
 				a: ["Stage 1: LightGBM classifier, will it be paid late?", "Stage 2: LightGBM regressor, when will it be paid?", "Imbalance handled with class weights, tuned with Optuna", "3 risk bands agreed with Collections"],
-				r: [{ v: "1.86 d", l: "MAE of the payment date" }, { v: "1M+", l: "statements, two years" }, { v: "14", l: "scoring runs a month" }],
+				r: [{ v: "1.86 d", l: "MAE of the payment date" }, { v: "1M+", l: "statements, two years" }],
 				n: ["Preventive actions per risk band, before the due date"]
 			},
 			diagram: {
@@ -224,9 +224,9 @@ window.PORTFOLIO = {
 			logos: ["bigquery", "vertex", "openai", "nextjs", "typescript"],
 			car: {
 				c: ["No one knew which table held what", "Every data question went to the data team", "No definitions for tables or columns"],
-				a: ["LLMs write a business definition for every table and column", "That semantic layer feeds a RAG agent", "Production Next.js agent behind a security gate", "Migrated the full pipeline from OpenAI to Google Cloud"],
+				a: ["LLMs write a business definition for every table and column", "That semantic layer feeds a RAG agent", "Production Next.js agent behind a security gate"],
 				r: [{ v: "4,000+", l: "tables in the semantic layer" }, { v: "20,000+", l: "columns with AI definitions" }],
-				n: ["Employees find tables, definitions and refresh schedules on their own", "Predictable LLM costs"]
+				n: ["Employees find tables, definitions and refresh schedules on their own"]
 			},
 			diagram: {
 				zones: [
