@@ -156,11 +156,10 @@ window.PORTFOLIO = {
 		diagram.zones: groups of stages drawn left → right; each stage has nodes { i, l }.
 		diagram.chips: controls or outputs listed under the diagram.
 		media: { type: "video" | "image" | "iframe", src, caption, illustrative? }
-		page: the old case-study filename, which now redirects here.
 	*/
 	projects: [
 		{
-			id: "call-audit-ai", featured: true, cat: "genai", page: "call_audit_ai.html",
+			id: "call-audit-ai", featured: true, cat: "genai",
 			title: "AI Sales Call Auditor",
 			where: "Telecom provider", role: "Sr Data Scientist", when: "2026",
 			kpi: { v: "~10k", l: "calls audited every night" },
@@ -189,7 +188,7 @@ window.PORTFOLIO = {
 			media: { type: "iframe", src: "prototipo_dashboard_auditorias.html", caption: "Interactive dashboard prototype", illustrative: true }
 		},
 		{
-			id: "payment-date", featured: true, cat: "ml", page: "payment_date.html",
+			id: "payment-date", featured: true, cat: "ml",
 			title: "Payment-Date Prediction",
 			where: "Fintech · Corporate cards", role: "Data Scientist", when: "2025–26",
 			kpi: { v: "1.86 d", l: "mean absolute error" },
@@ -217,7 +216,7 @@ window.PORTFOLIO = {
 			}
 		},
 		{
-			id: "data-support-agent", featured: true, cat: "genai", page: "data_catalog.html",
+			id: "data-support-agent", featured: true, cat: "genai",
 			title: "AI Data Support Agent",
 			where: "Telecom provider", role: "Sr Data Scientist", when: "2026",
 			kpi: { v: "4,000+", l: "tables documented by AI" },
@@ -245,7 +244,7 @@ window.PORTFOLIO = {
 			}
 		},
 		{
-			id: "ai-sales-agent", cat: "genai", page: "ai_sales_agent.html",
+			id: "ai-sales-agent", cat: "genai",
 			title: "AI Sales & Lead-Qualification Agent",
 			where: "Own practice", role: "Founder", when: "2026",
 			kpi: { v: "2-tier", l: "model routing with spend caps" },
@@ -272,7 +271,7 @@ window.PORTFOLIO = {
 			media: { type: "video", src: "videos/grounded_agent_clip.mp4", caption: "The agent running first-contact discovery" }
 		},
 		{
-			id: "restaurant-pnl", cat: "apps", page: "restaurant_pnl_platform.html",
+			id: "restaurant-pnl", cat: "apps",
 			title: "Restaurant Group P&L Platform",
 			where: "Own practice · Hospitality", role: "Founder", when: "2026",
 			kpi: { v: "1-click", l: "P&L per legal entity" },
@@ -299,7 +298,7 @@ window.PORTFOLIO = {
 			media: { type: "video", src: "videos/internal_app_clip.mp4", caption: "The platform running on dummy data" }
 		},
 		{
-			id: "data-analyst-agent", cat: "genai", page: "data_analyst_agent.html",
+			id: "data-analyst-agent", cat: "genai",
 			title: "Data Analyst Agent",
 			where: "Telecom provider", role: "Sr Data Scientist", when: "2026",
 			kpi: { v: "NL → SQL", l: "validated against the schema" },
@@ -325,7 +324,7 @@ window.PORTFOLIO = {
 			media: { type: "video", src: "videos/data_analyst_agent_clip.mp4", caption: "Answering a question in plain language" }
 		},
 		{
-			id: "code-reviewer", cat: "genai", page: "code_reviewer.html",
+			id: "code-reviewer", cat: "genai",
 			title: "Code Reviewer Agent",
 			where: "Telecom provider", role: "Sr Data Scientist", when: "2026",
 			kpi: { v: "SQL · Py", l: "reviewed and optimized" },
@@ -347,7 +346,7 @@ window.PORTFOLIO = {
 			media: { type: "video", src: "videos/code_reviewer_agent_clip.mp4", caption: "Reviewing and fixing a query" }
 		},
 		{
-			id: "call-center-rag", cat: "genai", page: "call_center_training_agent.html",
+			id: "call-center-rag", cat: "genai",
 			title: "Call Center Training Chatbot",
 			where: "Telecom provider", role: "Sr Data Scientist", when: "2026",
 			kpi: { v: "30+", l: "training decks in one chatbot" },
@@ -373,7 +372,7 @@ window.PORTFOLIO = {
 			}
 		},
 		{
-			id: "merchant-unifier", cat: "ml", page: "commerce_names.html",
+			id: "merchant-unifier", cat: "ml",
 			title: "Merchant Name Unifier",
 			where: "Fintech · Corporate cards", role: "Data Scientist", when: "2025–26",
 			kpi: { v: "3M", l: "merchant names unified" },
@@ -398,7 +397,7 @@ window.PORTFOLIO = {
 			}
 		},
 		{
-			id: "unit-economics-mart", cat: "apps", page: "unit_economics_mart.html",
+			id: "unit-economics-mart", cat: "apps",
 			title: "Client-Level P&L Data Mart",
 			where: "Fintech · Corporate cards", role: "Data Scientist", when: "2025–26",
 			kpi: { v: "10,000", l: "client P&Ls a month" },
@@ -421,7 +420,7 @@ window.PORTFOLIO = {
 			}
 		},
 		{
-			id: "collections-automation", cat: "apps", page: "collections_automation.html",
+			id: "collections-automation", cat: "apps",
 			title: "Collections Assignment Automation",
 			where: "Fintech · Corporate cards", role: "Data Scientist", when: "2025–26",
 			kpi: { v: "Hours → s", l: "daily manual task automated" },
@@ -443,7 +442,7 @@ window.PORTFOLIO = {
 			}
 		},
 		{
-			id: "speech-to-text", cat: "ml", page: "speech_to_text.html",
+			id: "speech-to-text", cat: "ml",
 			title: "Speech-to-Text Call Analytics",
 			where: "Telecom provider", role: "Data Scientist", when: "2023–25",
 			kpi: { v: "1,000s", l: "calls analyzed, no manual review" },
@@ -467,7 +466,7 @@ window.PORTFOLIO = {
 			}
 		},
 		{
-			id: "churn-segmentation", cat: "ml", page: "customer_segmentation.html",
+			id: "churn-segmentation", cat: "ml",
 			title: "Churn-Driver Segmentation",
 			where: "Telecom provider", role: "Data Scientist", when: "2023–25",
 			kpi: { v: "~200k", l: "high-risk customers a month" },
@@ -490,7 +489,7 @@ window.PORTFOLIO = {
 			}
 		},
 		{
-			id: "comments-sentiment", cat: "ml", page: "sentiment_analysis.html",
+			id: "comments-sentiment", cat: "ml",
 			title: "Survey Comments: Topics & Sentiment",
 			where: "Telecom provider", role: "Data Scientist", when: "2023–25",
 			kpi: { v: "~42k", l: "comments a month" },
@@ -515,7 +514,7 @@ window.PORTFOLIO = {
 			}
 		},
 		{
-			id: "geospatial", cat: "optim", page: "geospatial_analysis.html",
+			id: "geospatial", cat: "optim",
 			title: "Geospatial Campaign Attribution",
 			where: "Telecom provider", role: "Data Scientist", when: "2024",
 			kpi: { v: "~30k", l: "sales checked against seller routes" },
@@ -540,7 +539,7 @@ window.PORTFOLIO = {
 			media: { type: "image", src: "images/geospatial_areas_ventas.png", caption: "Seller areas (blue) and geolocated sales (red)" }
 		},
 		{
-			id: "supply-chain", cat: "optim", page: "optimization_model.html",
+			id: "supply-chain", cat: "optim",
 			title: "Supply Chain Route Optimization",
 			where: "Global consulting firm", role: "Data Science Sr. Analyst", when: "2022–23",
 			kpi: { v: "3,500", l: "stores · 8 distribution centers" },
