@@ -21,11 +21,11 @@ window.PORTFOLIO = {
 		linkedin: "https://www.linkedin.com/in/santiago-bruzza/",
 		github: "https://github.com/Bruzza-SB",
 		facts: [
-			{ i: "graduation-cap", t: "Industrial Engineer, UBA" },
-			{ i: "book-open", t: "Data Science specialization, ITBA (2027)" },
+			{ i: "graduation-cap", t: "Industrial Engineer @UBA" },
+			{ i: "book-open", t: "Data Science specialization @ITBA" },
 			{ i: "map-pin", t: "Buenos Aires, Argentina (UTC−3)" },
 			{ i: "languages", t: "Spanish · English" },
-			{ i: "briefcase-business", t: "Telecom · Fintech · Consulting" }
+			{ i: "briefcase-business", t: "Telecom · Fintech" }
 		]
 	},
 
