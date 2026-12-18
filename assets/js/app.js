@@ -38,7 +38,8 @@
 		const pr = P.profile;
 		$("#hero-name").textContent = pr.name;
 		$("#hero-role").textContent = pr.role;
-		$("#hero-pitch").textContent = pr.pitch;
+		const years = new Date().getFullYear() - pr.experienceStartYear + 1;
+		$("#hero-pitch").textContent = pr.pitch.replace("{years}", years);
 		$("#hero-facts").innerHTML = pr.facts.map((f) => `<li>${icon(f.i)}<span>${esc(f.t)}</span></li>`).join("");
 		const contact = `
 			<a class="btn btn-primary" href="mailto:${pr.email}">${icon("mail")}<span>${pr.email}</span></a>
