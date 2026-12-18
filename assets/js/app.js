@@ -275,17 +275,6 @@
 				<ul>${g.tools.map((id) => { const t = tool(id); return `<li>${icon(t.i)}<span>${esc(t.n)}</span></li>`; }).join("")}</ul>
 			</div>`).join("");
 	}
-	function renderEducation() {
-		$("#edu").innerHTML = P.education.map((e) => `
-			<div class="edu-card"><span class="edu-ic">${icon(e.i)}</span>
-				<div><h3>${esc(e.t)}</h3><p>${esc(e.s)}</p><p class="edu-meta"><span class="yr">${esc(e.w)}</span> ${esc(e.d)}</p></div>
-			</div>`).join("");
-		$("#certs").innerHTML = P.certifications.map((c) => {
-			const inner = `${icon("award")}<span><b>${esc(c.t)}</b><small>${esc(c.o)}${c.w ? `, ${c.w}` : ""}</small></span>`;
-			return `<li>${c.url ? `<a href="${c.url}" target="_blank" rel="noopener">${inner}</a>` : `<span class="cert">${inner}</span>`}</li>`;
-		}).join("");
-	}
-
 	/* ---------- Presenter keys ---------- */
 	const smooth = () => (matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth");
 	function sectionStep(d) {
@@ -347,7 +336,6 @@
 	renderProjects();
 	renderCareer();
 	renderStack();
-	renderEducation();
 	wireOverlay();
 	wireKeys();
 	wireNav();
