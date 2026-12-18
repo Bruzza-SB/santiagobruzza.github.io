@@ -1,46 +1,15 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js" data-theme="dark">
+<html lang="en">
 <head>
 	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1" />
-	<title>Customer Comments: Topics &amp;amp; Sentiment · Santiago Bruzza</title>
-	<meta name="description" content="An NLP pipeline (NLTK, TF-IDF, K-Means, sentiment scoring) that groups ~42k monthly survey comments into 5 business categories and scores their sentiment." />
-	<meta property="og:type" content="article" />
-	<meta property="og:title" content="Customer Comments: Topics &amp;amp; Sentiment · Santiago Bruzza" />
-	<meta property="og:description" content="An NLP pipeline (NLTK, TF-IDF, K-Means, sentiment scoring) that groups ~42k monthly survey comments into 5 business categories and scores their sentiment." />
-	<meta property="og:url" content="https://bruzza-sb.github.io/santiagobruzza.github.io/sentiment_analysis.html" />
-	<link rel="canonical" href="https://bruzza-sb.github.io/santiagobruzza.github.io/sentiment_analysis.html" />
-	<link rel="icon" href="images/machine-learning.png" type="image/png" />
-	<link rel="preconnect" href="https://fonts.googleapis.com" />
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" />
-	<link rel="stylesheet" href="assets/css/site.css" />
+	<title>Survey Comments: Topics &amp; Sentiment · Santiago Bruzza</title>
+	<!-- This project now lives on the main page; this file keeps old links (CV, Upwork) working. -->
+	<meta http-equiv="refresh" content="0; url=index.html#p/comments-sentiment" />
+	<link rel="canonical" href="https://bruzza-sb.github.io/santiagobruzza.github.io/index.html#p/comments-sentiment" />
+	<meta name="robots" content="noindex" />
+	<script>location.replace("index.html#p/comments-sentiment");</script>
 </head>
-<body data-page="case" data-project="comments-sentiment">
-	<header id="topbar" class="topbar"></header>
-
-	<main class="container">
-		<section class="case-hero">
-			<a class="back" href="index.html#projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All projects</a>
-			<p class="eyebrow">Telecom provider · Data Scientist · 2023–2025</p>
-			<h1>Customer Comments: Topics &amp; Sentiment</h1>
-			<p class="lede">Every time a customer contacts the company they get a satisfaction survey that ends with a free-text question. The Customer Intelligence team wanted that feedback analyzed automatically, every month.</p>
-			<ul class="tags"><li class="tag">NLP</li><li class="tag">TF-IDF</li><li class="tag">NLTK</li><li class="tag">K-Means</li><li class="tag">Sentiment analysis</li></ul>
-			<div class="kpis kpis-4"><div class="kpi" style="--kc:var(--c2)"><div class="v">~42k</div><div class="l">comments per month</div></div><div class="kpi" style="--kc:var(--c2)"><div class="v">5</div><div class="l">business categories</div></div><div class="kpi" style="--kc:var(--c2)"><div class="v">3</div><div class="l">sentiment classes</div></div><div class="kpi" style="--kc:var(--c2)"><div class="v">1.6M</div><div class="l">customer table joined</div></div></div>
-		</section>
-
-<section class="case-sec reveal"><h2><span class="num">01</span>Approach</h2><ol class="flow"><li><b>Clean</b><span>Tokenize, lowercase, remove stopwords and punctuation, lemmatize (NLTK).</span></li><li><b>Vectorize</b><span>TF-IDF matrix, plus features flagging words close to business terms such as “price” or “invoice”.</span></li><li><b>Cluster</b><span>K-Means with 5 clusters agreed with Customer Intelligence.</span></li><li><b>Score</b><span>Positive / neutral / negative with pysentiment.</span></li><li><b>Store</b><span>Results saved to the database and joined with customer data.</span></li></ol></section>
-<section class="case-sec reveal"><h2><span class="num">02</span>Categories &amp; sentiment</h2><div class="two-col"><figure class="card chart-card " style="margin:0"><figcaption><span class="chart-title">The 5 categories</span><span class="tag">Real figures</span></figcaption><div class="chart" data-chart='{"type": "donut", "data": [{"l": "Billing &amp; price", "v": 1}, {"l": "Services", "v": 1}, {"l": "Problem resolution", "v": 1}, {"l": "Service time", "v": 1}, {"l": "Customer attention", "v": 1}], "showValues": false, "center": {"v": "5", "l": "categories"}, "legend": ["Billing & price", "Services", "Problem resolution", "Service time", "Customer attention"], "alt": "The five comment categories"}'></div><p class="chart-note">Defined together with the Customer Intelligence team. Segments are equal on purpose: real shares are not shown.</p></figure><div style="display:grid;gap:14px;align-content:start"><figure class="media" style="margin:0"><img src="images/customer_comments_3.png" alt="Customer feedback." loading="lazy" /><figcaption>Customer feedback.</figcaption></figure><figure class="media" style="margin:0"><img src="images/sentiment_analysis.jpg" alt="Sentiment classes: positive, neutral, negative." loading="lazy" /><figcaption>Sentiment classes: positive, neutral, negative.</figcaption></figure></div></div></section>
-<section class="case-sec reveal"><h2><span class="num">03</span>Impact</h2><div class="prose"><p>Complete, automated analysis of survey feedback, ready to cross with customer data to drive improvements in service and customer care.</p></div></section>
-<section class="case-sec reveal"><h2><span class="num">04</span>Stack</h2><ul class="tags"><li class="tag">Python</li><li class="tag">SQL</li><li class="tag">Presto</li><li class="tag">NLTK</li><li class="tag">TF-IDF</li><li class="tag">scikit-learn</li><li class="tag">K-Means</li><li class="tag">pysentiment</li><li class="tag">Pandas</li></ul></section>
-
-		<nav id="case-nav" class="case-nav" aria-label="More projects"></nav>
-	</main>
-
-	<footer id="footer"></footer>
-
-	<script src="assets/data/portfolio.js"></script>
-	<script src="assets/js/charts.js"></script>
-	<script src="assets/js/app.js"></script>
+<body style="background:#051315;color:#e9f4ef;font-family:system-ui,sans-serif;padding:40px">
+	<p>This project moved. <a style="color:#00e47c" href="index.html#p/comments-sentiment">Open Survey Comments: Topics &amp; Sentiment</a>.</p>
 </body>
 </html>

@@ -1,47 +1,15 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js" data-theme="dark">
+<html lang="en">
 <head>
 	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1" />
-	<title>Supply Chain Clustering &amp;amp; Route Optimization · Santiago Bruzza</title>
-	<meta name="description" content="Distribution network optimization for a Canadian food manufacturer: K-Means store clustering, OSRM driving matrices, OR-Tools TSP routing, cost-to-serve allocation and what-if scenarios." />
-	<meta property="og:type" content="article" />
-	<meta property="og:title" content="Supply Chain Clustering &amp;amp; Route Optimization · Santiago Bruzza" />
-	<meta property="og:description" content="Distribution network optimization for a Canadian food manufacturer: K-Means store clustering, OSRM driving matrices, OR-Tools TSP routing, cost-to-serve allocation and what-if scenarios." />
-	<meta property="og:url" content="https://bruzza-sb.github.io/santiagobruzza.github.io/optimization_model.html" />
-	<link rel="canonical" href="https://bruzza-sb.github.io/santiagobruzza.github.io/optimization_model.html" />
-	<link rel="icon" href="images/machine-learning.png" type="image/png" />
-	<link rel="preconnect" href="https://fonts.googleapis.com" />
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" />
-	<link rel="stylesheet" href="assets/css/site.css" />
+	<title>Supply Chain Route Optimization · Santiago Bruzza</title>
+	<!-- This project now lives on the main page; this file keeps old links (CV, Upwork) working. -->
+	<meta http-equiv="refresh" content="0; url=index.html#p/supply-chain" />
+	<link rel="canonical" href="https://bruzza-sb.github.io/santiagobruzza.github.io/index.html#p/supply-chain" />
+	<meta name="robots" content="noindex" />
+	<script>location.replace("index.html#p/supply-chain");</script>
 </head>
-<body data-page="case" data-project="supply-chain">
-	<header id="topbar" class="topbar"></header>
-
-	<main class="container">
-		<section class="case-hero">
-			<a class="back" href="index.html#projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All projects</a>
-			<p class="eyebrow">Global consulting firm · Data Science Sr. Analyst · 2022–2023</p>
-			<h1>Supply Chain Clustering &amp; Route Optimization</h1>
-			<p class="lede">A Canadian food manufacturer wanted to minimize the total operating cost of its distribution network and decide which distribution center should supply which store.</p>
-			<ul class="tags"><li class="tag">OR-Tools</li><li class="tag">TSP</li><li class="tag">OSRM API</li><li class="tag">K-Means</li><li class="tag">Cost-to-serve</li><li class="tag">What-if scenarios</li></ul>
-			<div class="kpis kpis-4"><div class="kpi" style="--kc:var(--c4)"><div class="v">3,500</div><div class="l">stores mapped</div></div><div class="kpi" style="--kc:var(--c4)"><div class="v">8</div><div class="l">distribution centers</div></div><div class="kpi" style="--kc:var(--c4)"><div class="v">TSP</div><div class="l">routes with OR-Tools</div></div><div class="kpi" style="--kc:var(--c4)"><div class="v">Savings</div><div class="l">of thousands of dollars vs baseline</div></div></div>
-		</section>
-
-<section class="case-sec reveal"><h2><span class="num">01</span>Data</h2><div class="prose"><ul><li>8 DCs and 3,500 stores with latitude and longitude</li><li>Costs per DC from the P&amp;L: gasoline, truck depreciation, driver salary, loading</li><li>Monthly demand per store</li></ul></div></section>
-<section class="case-sec reveal"><h2><span class="num">02</span>Approach</h2><ol class="flow"><li><b>Cluster</b><span>K-Means on store coordinates; the number of clusters is set by truck limits (km and driving time).</span></li><li><b>Distances</b><span>Store↔store and store↔DC driving distance and time from the OSRM API.</span></li><li><b>Route</b><span>Traveling Salesman Problem solved with Google OR-Tools.</span></li><li><b>Cost-to-serve</b><span>Fuel, truck amortization, load/unload time and driver salary per unit × demand → trip and total cost.</span></li><li><b>Optimize</b><span>A cost-minimization model (built by a specialized optimization team) assigns DCs to stores.</span></li></ol></section>
-<section class="case-sec reveal"><h2><span class="num">03</span>Visuals</h2><div class="two-col"><figure class="card chart-card " style="margin:0"><figcaption><span class="chart-title">Stores clustered by location</span><span class="badge-illustrative">Illustrative · not real data</span></figcaption><div class="chart" data-chart='{"type": "scatter", "gen": "clusters", "centers": [[2, 2], [5, 7], [8, 3], [3, 8], [8, 8]], "n": 45, "spread": 0.8, "seed": 21, "r": 3, "groups": ["Cluster 1", "Cluster 2", "Cluster 3", "Cluster 4", "Cluster 5"], "alt": "Illustrative clusters of store locations"}'></div><p class="chart-note">Each dot is a store; colors are K-Means clusters sized to what one truck can cover.</p></figure><div style="display:grid;gap:14px"><figure class="media" style="margin:0"><img src="images/truck_fleet.jpg" alt="Truck fleet." loading="lazy" /><figcaption>Truck fleet.</figcaption></figure></div></div></section>
-<section class="case-sec reveal"><h2><span class="num">04</span>What-if scenarios</h2><div class="two-col"><ol class="layers"><li style="--lc:var(--c4)"><span class="n">01</span><div><b>Baseline</b><span>Current network cost.</span></div></li><li style="--lc:var(--c4)"><span class="n">02</span><div><b>New DCs</b><span>Open distribution centers in new locations.</span></div></li><li style="--lc:var(--c4)"><span class="n">03</span><div><b>Closures</b><span>Close existing distribution centers.</span></div></li></ol><div class="callout">The new supply plan had a <b>lower total cost than the baseline</b>, saving the company thousands of dollars. Stakeholders were very enthusiastic about the solution and the what-if analysis.</div></div></section>
-<section class="case-sec reveal"><h2><span class="num">05</span>Stack</h2><ul class="tags"><li class="tag">Python</li><li class="tag">scikit-learn</li><li class="tag">Pandas</li><li class="tag">NumPy</li><li class="tag">OR-Tools</li><li class="tag">OSRM API</li><li class="tag">K-Means</li></ul></section>
-
-		<nav id="case-nav" class="case-nav" aria-label="More projects"></nav>
-	</main>
-
-	<footer id="footer"></footer>
-
-	<script src="assets/data/portfolio.js"></script>
-	<script src="assets/js/charts.js"></script>
-	<script src="assets/js/app.js"></script>
+<body style="background:#051315;color:#e9f4ef;font-family:system-ui,sans-serif;padding:40px">
+	<p>This project moved. <a style="color:#00e47c" href="index.html#p/supply-chain">Open Supply Chain Route Optimization</a>.</p>
 </body>
 </html>

@@ -1,66 +1,15 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js" data-theme="dark">
+<html lang="en">
 <head>
 	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1" />
 	<title>Merchant Name Unifier · Santiago Bruzza</title>
-	<meta name="description" content="An NLP pipeline (regex, Hugging Face embeddings, DBSCAN, n-grams) that unifies 3M fragmented merchant names from card transactions into one merchant catalog." />
-	<meta property="og:type" content="article" />
-	<meta property="og:title" content="Merchant Name Unifier · Santiago Bruzza" />
-	<meta property="og:description" content="An NLP pipeline (regex, Hugging Face embeddings, DBSCAN, n-grams) that unifies 3M fragmented merchant names from card transactions into one merchant catalog." />
-	<meta property="og:url" content="https://bruzza-sb.github.io/santiagobruzza.github.io/commerce_names.html" />
-	<link rel="canonical" href="https://bruzza-sb.github.io/santiagobruzza.github.io/commerce_names.html" />
-	<link rel="icon" href="images/machine-learning.png" type="image/png" />
-	<link rel="preconnect" href="https://fonts.googleapis.com" />
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" />
-	<link rel="stylesheet" href="assets/css/site.css" />
+	<!-- This project now lives on the main page; this file keeps old links (CV, Upwork) working. -->
+	<meta http-equiv="refresh" content="0; url=index.html#p/merchant-unifier" />
+	<link rel="canonical" href="https://bruzza-sb.github.io/santiagobruzza.github.io/index.html#p/merchant-unifier" />
+	<meta name="robots" content="noindex" />
+	<script>location.replace("index.html#p/merchant-unifier");</script>
 </head>
-<body data-page="case" data-project="merchant-unifier">
-	<header id="topbar" class="topbar"></header>
-
-	<main class="container">
-		<section class="case-hero">
-			<a class="back" href="index.html#projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All projects</a>
-			<p class="eyebrow">Fintech · Data Scientist · 2025–2026</p>
-			<h1>Merchant Name Unifier</h1>
-			<p class="lede">The same merchant appears in transactions under many names: “Amazon US”, “Amazon MX”, store numbers, random codes. Without one name per merchant, market-share analysis and merchant-level products are impossible.</p>
-			<ul class="tags"><li class="tag">NLP</li><li class="tag">Embeddings</li><li class="tag">Hugging Face</li><li class="tag">DBSCAN</li><li class="tag">Entity resolution</li><li class="tag">Regex</li></ul>
-			<div class="kpis kpis-4"><div class="kpi" style="--kc:var(--c2)"><div class="v">3M</div><div class="l">merchant names processed</div></div><div class="kpi" style="--kc:var(--c2)"><div class="v">4</div><div class="l">stage pipeline</div></div><div class="kpi" style="--kc:var(--c2)"><div class="v">DBSCAN</div><div class="l">density-based clustering</div></div><div class="kpi" style="--kc:var(--c2)"><div class="v">1</div><div class="l">unified merchant catalog</div></div></div>
-		</section>
-
-<section class="case-sec reveal"><h2><span class="num">01</span>How it works</h2><div class="card demo" id="merchant-demo"><div class="chart-head"><span class="chart-title">Try it: click a unified name</span><span class="badge-illustrative">Illustrative · example names</span></div><div class="demo-grid"><div class="demo-raw"><code data-c="0">AMAZON MX</code><code data-c="1">STARBUCKS #118</code><code data-c="2">SPOTIFY P1A2B3</code><code data-c="0">AMAZON US</code><code data-c="1">STARBUCKS COFFEE</code><code data-c="0">AMAZON.COM*2K4X9</code><code data-c="2">SPOTIFY USA</code><code data-c="1">STARBUCKS 0423</code><code data-c="2">SPOTIFY AB</code></div><div class="demo-arrow">regex → embeddings → DBSCAN → n-grams →</div><div class="demo-out"><button type="button">AMAZON<span>3 raw names</span></button><button type="button">STARBUCKS<span>3 raw names</span></button><button type="button">SPOTIFY<span>3 raw names</span></button></div></div></div></section>
-<section class="case-sec reveal"><h2><span class="num">02</span>Approach</h2><ol class="flow"><li><b>Clean</b><span>Regex removes special characters and random alphanumeric strings, and normalizes case.</span></li><li><b>Embed</b><span>A Hugging Face embedding model turns each name into a vector.</span></li><li><b>Cluster</b><span>DBSCAN groups names that mean the same merchant.</span></li><li><b>Name</b><span>All n-grams per cluster are generated, and the most frequent and longest one becomes the unified name.</span></li></ol></section>
-<section class="case-sec reveal"><h2><span class="num">03</span>Impact</h2><div class="prose"><ul><li>A unique merchant catalog</li><li>Analyses that reflect true merchant market share</li><li>Enables features such as credit cards restricted to specific merchants</li></ul></div></section>
-<section class="case-sec reveal"><h2><span class="num">04</span>Visuals</h2><div style="max-width:560px"><figure class="media light" style="margin:0"><img style="aspect-ratio:2/1;object-fit:cover" src="images/commerce_name_500_500.png" alt="Database → preprocessing → embedding → clustering → text analytics." loading="lazy" /><figcaption>Database → preprocessing → embedding → clustering → text analytics.</figcaption></figure></div></section>
-<section class="case-sec reveal"><h2><span class="num">05</span>Stack</h2><ul class="tags"><li class="tag">Python</li><li class="tag">SQL</li><li class="tag">Regular expressions</li><li class="tag">Hugging Face</li><li class="tag">Embeddings</li><li class="tag">DBSCAN</li><li class="tag">Databricks</li></ul></section>
-
-		<nav id="case-nav" class="case-nav" aria-label="More projects"></nav>
-	</main>
-
-	<footer id="footer"></footer>
-
-	<script src="assets/data/portfolio.js"></script>
-	<script src="assets/js/charts.js"></script>
-	<script src="assets/js/app.js"></script>
-	<script>
-	(function () {
-		var demo = document.getElementById("merchant-demo");
-		if (!demo) return;
-		var colors = ["var(--c1)", "var(--c2)", "var(--c3)"];
-		var buttons = demo.querySelectorAll(".demo-out button");
-		var raw = demo.querySelectorAll(".demo-raw code");
-		function pick(i) {
-			buttons.forEach(function (b, j) { b.setAttribute("aria-pressed", String(i === j)); b.style.setProperty("--cc", colors[j]); });
-			raw.forEach(function (c) {
-				var on = +c.getAttribute("data-c") === i;
-				c.classList.toggle("hit", on);
-				c.style.setProperty("--cc", colors[+c.getAttribute("data-c")]);
-			});
-		}
-		buttons.forEach(function (b, i) { b.addEventListener("click", function () { pick(i); }); });
-		pick(0);
-	})();
-	</script>
+<body style="background:#051315;color:#e9f4ef;font-family:system-ui,sans-serif;padding:40px">
+	<p>This project moved. <a style="color:#00e47c" href="index.html#p/merchant-unifier">Open Merchant Name Unifier</a>.</p>
 </body>
 </html>
