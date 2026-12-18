@@ -86,9 +86,8 @@
 	}
 
 	function renderProjects() {
-		$("#featured").innerHTML = featured.map((p, k) => `
+		$("#featured").innerHTML = featured.map((p) => `
 			<button class="feat" type="button" data-open="${p.id}" data-pid="${p.id}">
-				<span class="feat-key" aria-hidden="true">${k + 1}</span>
 				<span class="feat-where">${esc(p.where)}, ${esc(p.when)}</span>
 				<span class="feat-title">${esc(p.title)}</span>
 				<span class="kpi"><span class="kpi-v">${esc(p.kpi.v)}</span><span class="kpi-l">${esc(p.kpi.l)}</span></span>

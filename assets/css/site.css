@@ -181,11 +181,7 @@ kbd {
 	transition: border-color .25s, transform .35s var(--ease), box-shadow .25s;
 }
 .feat:hover { border-color: var(--accent-line); transform: translateY(-3px); box-shadow: 0 24px 50px -30px rgba(0, 228, 124, .5); }
-.feat-key {
-	position: absolute; top: 18px; right: 18px; font: 600 .78rem/1 var(--mono); color: var(--muted);
-	border: 1px solid var(--line-2); border-bottom-width: 2px; border-radius: 6px; padding: 5px 7px;
-}
-.feat-where { color: var(--muted); font-size: .85rem; font-weight: 600; padding-right: 40px; }
+.feat-where { color: var(--muted); font-size: .85rem; font-weight: 600; }
 .feat-title { font-size: 1.55rem; font-weight: 800; letter-spacing: -.025em; line-height: 1.12; }
 .kpi { display: flex; flex-direction: column; margin-top: auto; }
 .kpi-v { font: 700 2.4rem/1 var(--mono); color: var(--accent); letter-spacing: -.03em; }
