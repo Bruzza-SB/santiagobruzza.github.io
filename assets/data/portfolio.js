@@ -168,8 +168,8 @@ window.PORTFOLIO = {
 			car: {
 				c: ["5 outsourced sales vendors, thousands of calls", "1 person audited ~100 calls a month by hand", "~15 min of audio per call"],
 				a: ["Nightly transcription on an on-prem GPU", "Card data masked before storage", "Gemini scores each call against the sales scorecard", "Dashboard from vendor down to the single call"],
-				r: [{ v: "~10k", l: "calls transcribed per night" }, { v: "US$0.04", l: "per audited call (approx.)" }, { v: "85/100", l: "pass mark; any critical error fails" }],
-				n: ["Every rejected call states why", "Built solo in about a month"]
+				r: [{ v: "~10k", l: "calls transcribed per night" }, { v: "US$0.04", l: "per audited call (approx.)" }],
+				n: ["Every rejected call states why", "Complete visibility for the sales team."]
 			},
 			diagram: {
 				zones: [
