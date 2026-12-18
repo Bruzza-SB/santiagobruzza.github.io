@@ -234,39 +234,6 @@
 		});
 	}
 
-	/* ---------- Career ---------- */
-	const ym = (s) => { const [y, m] = s.split("-").map(Number); return y + (m - 1) / 12; };
-	function renderCareer() {
-		const now = new Date(), nowY = now.getFullYear() + now.getMonth() / 12;
-		const min = 2021, max = Math.max(2027, Math.ceil(nowY));
-		const pct = (v) => ((v - min) / (max - min)) * 100;
-		const years = [];
-		for (let y = min; y <= max; y++) years.push(y);
-		$("#gantt").innerHTML = `
-			<div class="g-axis" aria-hidden="true">${years.map((y) => `<span style="left:${pct(y)}%">${y}</span>`).join("")}</div>
-			<div class="g-rows">${P.experience.map((e) => {
-				const s = ym(e.start), f = e.end ? ym(e.end) : nowY;
-				return `<button class="g-row" type="button" data-exp="${e.id}" aria-pressed="false">
-					<span class="g-label"><span class="g-ic">${icon(e.i)}</span><span><b>${esc(e.title)}</b><small>${esc(e.org)}</small></span></span>
-					<span class="g-track"><span class="g-bar${e.end ? "" : " live"}" style="left:${pct(s)}%;width:${Math.max(pct(f) - pct(s), 1.5)}%"></span></span>
-				</button>`;
-			}).join("")}</div>`;
-		$$(".g-row").forEach((b) => b.addEventListener("click", () => selectRole(b.dataset.exp)));
-		selectRole(P.experience[0].id);
-	}
-
-	const fmt = (s) => { if (!s) return "Present"; const [y, m] = s.split("-"); return `${["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][+m - 1]} ${y}`; };
-	function selectRole(id) {
-		const e = P.experience.find((x) => x.id === id);
-		$$(".g-row").forEach((b) => { const on = b.dataset.exp === id; b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); });
-		$("#role-card").innerHTML = `
-			<div class="rc-head"><span class="rc-ic">${icon(e.i)}</span><div><h3>${esc(e.title)}</h3><p>${esc(e.org)}</p></div></div>
-			<p class="rc-when">${fmt(e.start)} – ${fmt(e.end)} <span>${esc(e.place)}</span></p>
-			<ul class="rc-points">${e.points.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
-			${e.projects.length ? `<div class="rc-projects">${e.projects.map((pid) => `<button type="button" class="pill" data-open="${pid}">${icon("arrow-right")}${esc(byId[pid].title)}</button>`).join("")}</div>` : ""}`;
-		$$("#role-card [data-open]").forEach((b) => b.addEventListener("click", () => openProject(b.dataset.open, b)));
-	}
-
 	/* ---------- Stack, education ---------- */
 	function renderStack() {
 		$("#stack-grid").innerHTML = P.stack.map((g) => `
@@ -333,7 +300,6 @@
 
 	renderHero();
 	renderProjects();
-	renderCareer();
 	renderStack();
 	wireOverlay();
 	wireKeys();
