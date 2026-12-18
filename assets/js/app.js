@@ -48,7 +48,9 @@
 			<a class="btn" href="${pr.whatsapp}" target="_blank" rel="noopener">${icon("phone")}<span>WhatsApp</span></a>`;
 		$("#hero-contact").innerHTML = contact;
 		$("#footer-contact").innerHTML = contact;
-		$("#top-contact").href = `mailto:${pr.email}`;
+		$("#top-contact").href = pr.whatsapp;
+		$("#top-contact").target = "_blank";
+		$("#top-contact").rel = "noopener";
 
 		/* Tool logos placed around the portrait */
 		const ring = ["python", "sql", "claude", "gemini", "sklearn", "databricks", "gcp", "github"];
