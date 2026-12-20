@@ -450,6 +450,7 @@ kbd {
 	.wrap { width: min(var(--wrap), 100% - 32px); }
 	.facts { grid-template-columns: 1fr; }
 	.caps, .more, .stack, .edu { grid-template-columns: 1fr; }
+	.cap { justify-content: flex-start; }
 	.gantt { --label: 1fr; }
 	.g-row { grid-template-columns: 1fr; gap: 6px; }
 	.g-track { margin-left: 48px; }
