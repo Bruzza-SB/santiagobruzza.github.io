@@ -306,7 +306,7 @@ kbd {
 .footer .contact-row { margin-top: 0; }
 
 /* ---------- Project overlay ---------- */
-.overlay { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 16px; }
+.overlay { position: fixed; inset: 0; height: 100dvh; z-index: 50; display: flex; align-items: center; justify-content: center; padding: 16px; }
 .overlay[hidden] { display: none; }
 .ov-backdrop { position: absolute; inset: 0; background: rgba(2, 10, 11, .72); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .ov-panel {
@@ -317,15 +317,15 @@ kbd {
 }
 .ov-panel:focus { outline: none; }
 @keyframes ov-in { from { opacity: 0; transform: translateY(14px) scale(.985); } to { opacity: 1; transform: none; } }
-.ov-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; padding: 22px 26px 16px; border-bottom: 1px solid var(--line); }
+.ov-head { flex: none; display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; padding: 22px 26px 16px; border-bottom: 1px solid var(--line); }
 .ov-meta { color: var(--muted); font-size: .88rem; font-weight: 600; }
 .ov-head h2 { font-size: clamp(1.6rem, 2.8vw, 2.3rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.08; margin-top: 4px; }
 .ov-ctrl { display: flex; align-items: center; gap: 8px; flex: none; }
 .ov-count { font: 500 .82rem/1 var(--mono); color: var(--muted); margin-right: 6px; }
-.ov-body { overflow-y: auto; padding: 20px 26px 26px; display: grid; gap: 18px; }
+.ov-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 20px 26px 26px; display: grid; gap: 18px; }
 
 /* Context → Action → Result */
-.car { display: grid; grid-template-columns: minmax(0, .9fr) auto minmax(0, 1.15fr) auto minmax(0, 1.1fr); align-items: stretch; gap: 10px; }
+.car { min-width: 0; display: grid; grid-template-columns: minmax(0, .9fr) auto minmax(0, 1.15fr) auto minmax(0, 1.1fr); align-items: stretch; gap: 10px; }
 .car-col { padding: 18px 20px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--glass); }
 .car-col h3 { display: flex; align-items: center; gap: 9px; font-size: 1.02rem; font-weight: 800; margin-bottom: 12px; }
 .car-col h3 .ic { width: 22px; height: 22px; padding: 4px; box-sizing: content-box; border-radius: 9px; }
@@ -347,7 +347,7 @@ kbd {
 .car-arrow .ic { width: 22px; height: 22px; }
 
 /* Architecture block */
-.arch { border-radius: var(--r-lg); border: 1px solid var(--line); background: rgba(255, 255, 255, .02); padding: 16px 18px 18px; }
+.arch { min-width: 0; border-radius: var(--r-lg); border: 1px solid var(--line); background: rgba(255, 255, 255, .02); padding: 16px 18px 18px; }
 .tabs { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--glass-2); border: 1px solid var(--line); margin-bottom: 16px; }
 .tabs button { display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border-radius: 999px; font-weight: 700; font-size: .88rem; color: var(--text-2); }
 .tabs button[aria-selected="true"] { background: var(--accent); color: var(--accent-ink); }
@@ -403,8 +403,8 @@ kbd {
 
 /* Demo */
 .media { display: grid; gap: 10px; }
-.media video, .media img { width: 100%; max-height: 62vh; object-fit: contain; border-radius: var(--r-md); background: #000; border: 1px solid var(--line); }
-.media iframe { width: 100%; height: 62vh; border: 1px solid var(--line); border-radius: var(--r-md); background: #fff; }
+.media video, .media img { width: 100%; max-height: 62dvh; object-fit: contain; border-radius: var(--r-md); background: #000; border: 1px solid var(--line); }
+.media iframe { width: 100%; height: 62dvh; border: 1px solid var(--line); border-radius: var(--r-md); background: #fff; }
 .media figcaption { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; color: var(--muted); font-size: .86rem; }
 .media .ext { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; font-weight: 600; }
 .badge-illustrative { font-size: .74rem; font-weight: 700; color: #ffb86b; border: 1px solid rgba(255, 184, 107, .4); background: rgba(255, 184, 107, .1); padding: 3px 9px; border-radius: 999px; }
@@ -450,6 +450,7 @@ kbd {
 	.wrap { width: min(var(--wrap), 100% - 32px); }
 	.facts { grid-template-columns: 1fr; }
 	.caps, .more, .stack, .edu { grid-template-columns: 1fr; }
+	.cap { justify-content: flex-start; }
 	.gantt { --label: 1fr; }
 	.g-row { grid-template-columns: 1fr; gap: 6px; }
 	.g-track { margin-left: 48px; }

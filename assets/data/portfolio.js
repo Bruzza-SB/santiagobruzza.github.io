@@ -204,7 +204,7 @@ window.PORTFOLIO = {
 					{ t: "Databricks", stages: [
 						{ t: "Data", n: [{ i: "database", l: "1M+ statements" }] },
 						{ t: "Split", n: [{ i: "split", l: "Out-of-time + temporal CV" }] },
-						{ t: "Features", n: [{ i: "python", l: "Lags, interactions, encodings" }] },
+						{ t: "Features", n: [{ i: "python", l: "Payment behavior, Company info." }] },
 						{ t: "Will it be late?", n: [{ i: "trees", l: "LightGBM classifier" }] },
 						{ t: "Calibrate & explain", n: [{ i: "shield-check", l: "Calibration and Drivers" }] }
 					] },
