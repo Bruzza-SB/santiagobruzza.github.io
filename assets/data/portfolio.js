@@ -121,7 +121,7 @@ window.PORTFOLIO = {
 		{
 			id: "fintech", title: "Data Scientist", org: "Fintech · Corporate credit cards", i: "credit-card",
 			start: "2025-01", end: "2026-06", place: "Remote",
-			points: ["Payment-date prediction, MAE 1.86 days", "Monthly P&L for 10,000 clients", "3M merchant names unified with NLP"],
+			points: ["Late-payment prediction, PR-AUC 0.52", "Monthly P&L for 10,000 clients", "3M merchant names unified with NLP"],
 			projects: ["payment-date", "unit-economics-mart", "merchant-unifier", "collections-automation"]
 		},
 		{
@@ -189,30 +189,31 @@ window.PORTFOLIO = {
 		},
 		{
 			id: "payment-date", featured: true, cat: "ml",
-			title: "Payment-Date Prediction",
+			title: "Late-Payment Prediction",
 			where: "Fintech · Corporate cards", role: "Data Scientist", when: "2025–26",
-			kpi: { v: "1.86 d", l: "mean absolute error" },
-			logos: ["python", "lightgbm", "optuna", "sklearn", "databricks", "metabase"],
+			kpi: { v: "2.6x", l: "PR-AUC vs baseline" },
+			logos: ["python", "pyspark", "lightgbm", "optuna", "sklearn", "databricks", "metabase"],
 			car: {
-				c: ["~20% of statements are paid late", "The collections team took action after the due date.", "Collections goal: recover 97% of the month's debt"],
-				a: ["Stage 1: LightGBM classifier, will it be paid late?", "Stage 2: LightGBM regressor, when will it be paid?", "Imbalance handled with class weights, tuned with Optuna", "3 risk bands agreed with Collections"],
-				r: [{ v: "1.86 d", l: "MAE of the payment date" }, { v: "1M+", l: "statements, two years" }],
-				n: ["Preventive actions per risk band, before the due date"]
+				c: ["~20% of statements are paid late, 2–3% unpaid", "Collections acted only after the due date", "Collections goal: recover 97% of the month's debt", "1M+ statements, two years"],
+				a: ["LightGBM classifier, out-of-time split + temporal cross-validation", "scale_pos_weight for imbalance, tuned with Optuna (PR-AUC objective)", "Isotonic calibration + SHAP to explain the drivers", "Refactored into PySpark classes with unit tests, deployed on Databricks"],
+				r: [{ v: "2.6x", l: "PR-AUC vs baseline (0.52 vs ~0.20)" }, { v: "3 segments", l: "risk-based, defined with Collections" }],
+				n: ["Preventive actions per risk segment, before the due date", "Ranking to determine which clients to contact first"]
 			},
 			diagram: {
 				zones: [
 					{ t: "Databricks", stages: [
 						{ t: "Data", n: [{ i: "database", l: "1M+ statements" }] },
+						{ t: "Split", n: [{ i: "split", l: "Out-of-time + temporal CV" }] },
 						{ t: "Features", n: [{ i: "python", l: "Lags, interactions, encodings" }] },
-						{ t: "Will it be late?", n: [{ i: "trees", l: "LightGBM classifier" }, { i: "gauge", l: "Optuna, recall-focused" }] },
-						{ t: "When?", n: [{ i: "trees", l: "LightGBM regressor" }] }
+						{ t: "Will it be late?", n: [{ i: "trees", l: "LightGBM classifier" }] },
+						{ t: "Calibrate & explain", n: [{ i: "shield-check", l: "Calibration and Drivers" }] }
 					] },
 					{ t: "Collections", stages: [
 						{ t: "Monitor", n: [{ i: "metabase", l: "Metabase dashboard" }] },
 						{ t: "Act", n: [{ i: "headset", l: "Preventive actions" }] }
 					] }
 				],
-				chips: [{ i: "signal-low", l: "Band 1: 50–65%" }, { i: "signal-medium", l: "Band 2: 65–80%" }, { i: "signal-high", l: "Band 3: 80–100%" }, { i: "flask-conical", l: "Unit-tested in production" }]
+				chips: [{ i: "signal-low", l: "Segment 1: 50–65%" }, { i: "signal-medium", l: "Segment 2: 65–80%" }, { i: "signal-high", l: "Segment 3: 80–100%" }, { i: "flask-conical", l: "Unit-tested in production" }]
 			}
 		},
 		{
