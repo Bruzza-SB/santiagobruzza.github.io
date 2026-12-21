@@ -109,8 +109,8 @@ window.PORTFOLIO = {
 		{
 			id: "telecom-sr", title: "Sr Data Scientist", org: "Telecom provider (Internet & TV)", i: "radio-tower",
 			start: "2026-06", end: null, place: "Buenos Aires · Hybrid",
-			points: ["AI data support agent over 4,000+ tables", "AI auditor for ~10k sales calls a night", "Analyst, code-review and RAG agents"],
-			projects: ["data-support-agent", "call-audit-ai", "data-analyst-agent", "code-reviewer", "call-center-rag"]
+			points: ["AI data support agent over 4,000+ tables", "AI auditor for ~10k sales calls a night"],
+			projects: ["data-support-agent", "call-audit-ai"]
 		},
 		{
 			id: "consultant", title: "Independent Data & AI Consultant", org: "Own practice · SMB clients", i: "rocket",
@@ -127,8 +127,8 @@ window.PORTFOLIO = {
 		{
 			id: "telecom-ds", title: "Data Scientist", org: "Telecom provider (Internet & TV)", i: "radio-tower",
 			start: "2023-12", end: "2025-01", place: "Buenos Aires · Hybrid",
-			points: ["Speech-to-text call analytics", "Churn-driver segmentation (1.6M customers)", "Geospatial campaign attribution"],
-			projects: ["speech-to-text", "churn-segmentation", "comments-sentiment", "geospatial"]
+			points: ["Geospatial campaign attribution (100k+ GPS points)", "PySpark EDA over 6M customers"],
+			projects: ["geospatial"]
 		},
 		{
 			id: "consulting-sr", title: "Data Science Sr. Analyst", org: "Global consulting firm · AI & analytics", i: "briefcase-business",
@@ -299,80 +299,6 @@ window.PORTFOLIO = {
 			media: { type: "video", src: "videos/internal_app_clip.mp4", caption: "The platform running on dummy data" }
 		},
 		{
-			id: "data-analyst-agent", cat: "genai",
-			title: "Data Analyst Agent",
-			where: "Telecom provider", role: "Sr Data Scientist", when: "2026",
-			kpi: { v: "NL → SQL", l: "validated against the schema" },
-			logos: ["openai", "python", "streamlit", "plotly"],
-			car: {
-				c: ["Analyses depended on people who write SQL"],
-				a: ["The model reads the question plus schema metadata", "Writes SQL and checks it against the schema", "Returns a table and an interactive chart"],
-				r: [{ v: "NL → SQL", l: "questions in plain language" }, { v: "VPN", l: "available company-wide" }],
-				n: ["Business users run their own analyses"]
-			},
-			diagram: {
-				zones: [
-					{ t: "Streamlit app on a VM", stages: [
-						{ t: "Ask", n: [{ i: "user", l: "Business question" }] },
-						{ t: "Interpret", n: [{ i: "sparkles", l: "OpenAI + schema metadata" }] },
-						{ t: "Write", n: [{ i: "code-xml", l: "SQL query" }] },
-						{ t: "Validate", n: [{ i: "shield-check", l: "Check against schema" }] },
-						{ t: "Query", n: [{ i: "database", l: "Company databases" }] },
-						{ t: "Show", n: [{ i: "plotly", l: "Table + chart" }] }
-					] }
-				]
-			},
-			media: { type: "video", src: "videos/data_analyst_agent_clip.mp4", caption: "Answering a question in plain language" }
-		},
-		{
-			id: "code-reviewer", cat: "genai",
-			title: "Code Reviewer Agent",
-			where: "Telecom provider", role: "Sr Data Scientist", when: "2026",
-			kpi: { v: "SQL · Py", l: "reviewed and optimized" },
-			logos: ["openai", "python", "streamlit"],
-			car: {
-				c: ["SQL and Python code needed a fast, self-serve review"],
-				a: ["Paste code or upload a file", "An LLM explains errors and weak spots", "Returns a corrected, optimized version"],
-				r: [{ v: "SQL · Py", l: "and other code files" }, { v: "VPN", l: "available company-wide" }]
-			},
-			diagram: {
-				zones: [
-					{ t: "Streamlit app on a VM", stages: [
-						{ t: "Input", n: [{ i: "file-code", l: ".sql, .py or pasted code" }] },
-						{ t: "Review", n: [{ i: "sparkles", l: "LLM via OpenAI API" }] },
-						{ t: "Return", n: [{ i: "message-square-text", l: "Review comments" }, { i: "circle-check", l: "Optimized code" }] }
-					] }
-				]
-			},
-			media: { type: "video", src: "videos/code_reviewer_agent_clip.mp4", caption: "Reviewing and fixing a query" }
-		},
-		{
-			id: "call-center-rag", cat: "genai",
-			title: "Call Center Training Chatbot",
-			where: "Telecom provider", role: "Sr Data Scientist", when: "2026",
-			kpi: { v: "30+", l: "training decks in one chatbot" },
-			logos: ["pptx", "gemini", "vertex", "python"],
-			car: {
-				c: ["Training spread across 30+ PowerPoint decks", "Much of it locked in images and tables"],
-				a: ["Extract text, tables and images to JSON", "Gemini describes every image", "Index the corpus in Vertex AI for RAG"],
-				r: [{ v: "30+", l: "decks in one searchable chatbot" }, { v: "3", l: "content types: text, tables, images" }],
-				n: ["Agents ask questions instead of opening decks"]
-			},
-			diagram: {
-				zones: [
-					{ t: "Ingest", stages: [
-						{ t: "Decks", n: [{ i: "presentation", l: "30+ training decks" }] },
-						{ t: "Extract", n: [{ i: "python", l: "python-pptx → JSON" }] },
-						{ t: "Describe", n: [{ i: "googlegemini", l: "Gemini reads images" }] }
-					] },
-					{ t: "Vertex AI", stages: [
-						{ t: "Index", n: [{ i: "googlecloud", l: "RAG corpus" }] },
-						{ t: "Chat", n: [{ i: "bot", l: "Training chatbot" }] }
-					] }
-				]
-			}
-		},
-		{
 			id: "merchant-unifier", cat: "ml",
 			title: "Merchant Name Unifier",
 			where: "Fintech · Corporate cards", role: "Data Scientist", when: "2025–26",
@@ -438,78 +364,6 @@ window.PORTFOLIO = {
 						{ t: "Detect", n: [{ i: "n8n", l: "Find overdue accounts" }] },
 						{ t: "Assign", n: [{ i: "users", l: "Split among agents" }] },
 						{ t: "Sync", n: [{ i: "hubspot", l: "HubSpot" }] }
-					] }
-				]
-			}
-		},
-		{
-			id: "speech-to-text", cat: "ml",
-			title: "Speech-to-Text Call Analytics",
-			where: "Telecom provider", role: "Data Scientist", when: "2023–25",
-			kpi: { v: "1,000s", l: "calls analyzed, no manual review" },
-			logos: ["gcp", "python", "huggingface", "sklearn"],
-			car: {
-				c: ["Thousands of calls no one could listen to", "Needed: call topics and agent performance"],
-				a: ["Transcribe with GCP Speech-to-Text", "Transformer text embeddings", "Unsupervised clustering into topics"],
-				r: [{ v: "1,000s", l: "calls analyzed without manual review" }],
-				n: ["Visibility into customer needs and recurring issues"]
-			},
-			diagram: {
-				zones: [
-					{ t: "Pipeline", stages: [
-						{ t: "Audio", n: [{ i: "audio-lines", l: "Inbound & outbound calls" }] },
-						{ t: "Transcribe", n: [{ i: "googlecloud", l: "Speech-to-Text API" }] },
-						{ t: "Embed", n: [{ i: "brain", l: "Transformer embeddings" }] },
-						{ t: "Cluster", n: [{ i: "boxes", l: "Unsupervised clustering" }] },
-						{ t: "Insight", n: [{ i: "chart-column", l: "Topics & agent performance" }] }
-					] }
-				]
-			}
-		},
-		{
-			id: "churn-segmentation", cat: "ml",
-			title: "Churn-Driver Segmentation",
-			where: "Telecom provider", role: "Data Scientist", when: "2023–25",
-			kpi: { v: "~200k", l: "high-risk customers a month" },
-			logos: ["python", "sklearn", "presto", "pandas"],
-			car: {
-				c: ["A churn model said who would leave, not why", "Retention needed the cause to pick the action"],
-				a: ["Take high-risk customers from a 1.6M base", "Quantile-encode billing, tenure and support features", "K-Means into 3 cause segments"],
-				r: [{ v: "1.6M", l: "customer base" }, { v: "~200k", l: "segmented every month" }, { v: "3", l: "causes: technical, commercial, both" }]
-			},
-			diagram: {
-				zones: [
-					{ t: "Monthly run", stages: [
-						{ t: "Base", n: [{ i: "presto", l: "1.6M customers" }] },
-						{ t: "Filter", n: [{ i: "filter", l: "High churn risk" }] },
-						{ t: "Encode", n: [{ i: "python", l: "Quintile features" }] },
-						{ t: "Cluster", n: [{ i: "scikitlearn", l: "K-Means" }] },
-						{ t: "Act", n: [{ i: "wrench", l: "Technical cause" }, { i: "receipt", l: "Commercial cause" }] }
-					] }
-				]
-			}
-		},
-		{
-			id: "comments-sentiment", cat: "ml",
-			title: "Survey Comments: Topics & Sentiment",
-			where: "Telecom provider", role: "Data Scientist", when: "2023–25",
-			kpi: { v: "~42k", l: "comments a month" },
-			logos: ["python", "nltk", "sklearn", "presto"],
-			car: {
-				c: ["~42k free-text survey comments a month", "Customer Intelligence wanted them analyzed automatically"],
-				a: ["Clean and lemmatize with NLTK", "TF-IDF + K-Means into 5 business categories", "Score positive, neutral or negative"],
-				r: [{ v: "~42k", l: "comments a month" }, { v: "5", l: "business categories" }, { v: "3", l: "sentiment classes" }],
-				n: ["Joined to customer data"]
-			},
-			diagram: {
-				zones: [
-					{ t: "Monthly run", stages: [
-						{ t: "Comments", n: [{ i: "message-square-text", l: "Survey answers" }] },
-						{ t: "Clean", n: [{ i: "text-search", l: "NLTK, lemmatization" }] },
-						{ t: "Vectorize", n: [{ i: "table", l: "TF-IDF" }] },
-						{ t: "Group", n: [{ i: "scikitlearn", l: "K-Means, 5 topics" }] },
-						{ t: "Score", n: [{ i: "smile", l: "Sentiment" }] },
-						{ t: "Store", n: [{ i: "presto", l: "Joined to customers" }] }
 					] }
 				]
 			}
