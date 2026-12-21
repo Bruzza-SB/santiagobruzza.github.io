@@ -32,7 +32,7 @@ window.PORTFOLIO = {
 
 	/* "What I do": the four areas. Clicking one highlights its projects. */
 	capabilities: [
-		{ id: "genai", i: "bot", t: "LLM agents & GenAI", d: "Agents, RAG and LLM pipelines in production" },
+		{ id: "genai", i: "bot", t: "AI agents & GenAI", d: "Agents, RAG and LLM pipelines in production" },
 		{ id: "ml", i: "brain", t: "Machine learning & NLP", d: "Predictive models, clustering and text analytics" },
 		{ id: "apps", i: "workflow", t: "Data apps & automation", d: "Internal apps, data pipelines and workflows" },
 		{ id: "optim", i: "route", t: "Optimization & geospatial", d: "Routing, cost-to-serve and spatial analysis" }
