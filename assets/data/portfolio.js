@@ -14,7 +14,7 @@ window.PORTFOLIO = {
 	profile: {
 		name: "Santiago Bruzza",
 		role: "Senior Data Scientist",
-		pitch: "Senior Data Scientist and Industrial Engineer with {years}+ years of experience shipping AI agents, LLM-powered workflows and ML models to production in telecom and fintech.",
+		pitch: "Senior Data Scientist and Industrial Engineer with {years}+ years of experience shipping AI agents, LLM-powered workflows and ML models to production in telecom and fintech, across marketing, sales, customer experience, finance and risk.",
 		experienceStartYear: 2021,
 		email: "bruzza.sb@gmail.com",
 		phone: "+54 9 11 5975 9988",
@@ -26,7 +26,7 @@ window.PORTFOLIO = {
 			{ i: "book-open", t: "Data Science specialization @ITBA" },
 			{ i: "map-pin", t: "Buenos Aires, Argentina (UTC−3)" },
 			{ i: "languages", t: "Spanish · English" },
-			{ i: "briefcase-business", t: "Telecom · Fintech" }
+			/* { i: "briefcase-business", t: "Telecom · Fintech" } */
 		]
 	},
 
