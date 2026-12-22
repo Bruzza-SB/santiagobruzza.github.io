@@ -109,7 +109,7 @@ window.PORTFOLIO = {
 		{
 			id: "telecom-sr", title: "Sr Data Scientist", org: "Telecom provider (Internet & TV)", i: "radio-tower",
 			start: "2026-06", end: null, place: "Buenos Aires · Hybrid",
-			points: ["AI data support agent over 4,000+ tables", "AI auditor for ~10k sales calls a night"],
+			points: ["AI data support agent over the whole data warehouse", "AI auditor for ~10k sales calls a night"],
 			projects: ["data-support-agent", "call-audit-ai"]
 		},
 		{
@@ -121,13 +121,13 @@ window.PORTFOLIO = {
 		{
 			id: "fintech", title: "Data Scientist", org: "Fintech · Corporate credit cards", i: "credit-card",
 			start: "2025-01", end: "2026-06", place: "Remote",
-			points: ["Late-payment prediction, PR-AUC 0.52", "Monthly P&L for 10,000 clients", "3M merchant names unified with NLP"],
+			points: ["Late-payment prediction, 2.6x PR-AUC vs baseline", "Monthly P&L for every client", "Millions of merchant names unified with NLP"],
 			projects: ["payment-date", "unit-economics-mart", "merchant-unifier", "collections-automation"]
 		},
 		{
 			id: "telecom-ds", title: "Data Scientist", org: "Telecom provider (Internet & TV)", i: "radio-tower",
 			start: "2023-12", end: "2025-01", place: "Buenos Aires · Hybrid",
-			points: ["Geospatial campaign attribution (100k+ GPS points)", "PySpark EDA over 6M customers"],
+			points: ["Geospatial campaign attribution from seller GPS traces", "PySpark EDA over the full customer base"],
 			projects: ["geospatial"]
 		},
 		{
@@ -165,9 +165,9 @@ window.PORTFOLIO = {
 			kpi: { v: "~10k", l: "calls audited every night" },
 			logos: ["whisperx", "h100", "gemini", "vertex", "bigquery", "nextjs", "cloudrun"],
 			car: {
-				c: ["5 outsourced sales vendors, thousands of calls", "1 person audited ~100 calls a month by hand", "~15 min of audio per call"],
+				c: ["Several outsourced sales vendors, thousands of calls", "Manual audits covered only a tiny sample of calls", "~15 min of audio per call"],
 				a: ["Nightly transcription on an on-prem GPU", "Card data masked before storage", "Gemini scores each call against the sales scorecard", "Dashboard from vendor down to the single call"],
-				r: [{ v: "~10k", l: "calls transcribed per night" }, { v: "US$0.04", l: "per audited call (approx.)" }],
+				r: [{ v: "~10k", l: "calls transcribed per night" }, { v: "Cents", l: "per audited call" }],
 				n: ["Every rejected call states why", "Complete visibility for the sales team."]
 			},
 			diagram: {
@@ -194,15 +194,15 @@ window.PORTFOLIO = {
 			kpi: { v: "2.6x", l: "PR-AUC vs baseline" },
 			logos: ["python", "pyspark", "lightgbm", "optuna", "sklearn", "databricks", "metabase"],
 			car: {
-				c: ["~20% of statements are paid late, 2–3% unpaid", "Collections acted only after the due date", "Collections goal: recover 97% of the month's debt", "1M+ statements, two years"],
+				c: ["Late payments hurt cash flow and collections", "Collections acted only after the due date", "Two years of statements"],
 				a: ["LightGBM classifier, out-of-time split + temporal cross-validation", "scale_pos_weight for imbalance, tuned with Optuna (PR-AUC objective)", "Isotonic calibration + SHAP to explain the drivers", "Refactored into PySpark classes with unit tests, deployed on Databricks"],
-				r: [{ v: "2.6x", l: "PR-AUC vs baseline (0.52 vs ~0.20)" }, { v: "3 segments", l: "risk-based, defined with Collections" }],
+				r: [{ v: "2.6x", l: "PR-AUC vs baseline" }, { v: "3 segments", l: "risk-based, defined with Collections" }],
 				n: ["Preventive actions per risk segment, before the due date", "Ranking to determine which clients to contact first"]
 			},
 			diagram: {
 				zones: [
 					{ t: "Databricks", stages: [
-						{ t: "Data", n: [{ i: "database", l: "1M+ statements" }] },
+						{ t: "Data", n: [{ i: "database", l: "Two years of statements" }] },
 						{ t: "Split", n: [{ i: "split", l: "Out-of-time + temporal CV" }] },
 						{ t: "Features", n: [{ i: "python", l: "Payment behavior, Company info." }] },
 						{ t: "Will it be late?", n: [{ i: "trees", l: "LightGBM classifier" }] },
@@ -220,12 +220,12 @@ window.PORTFOLIO = {
 			id: "data-support-agent", featured: true, cat: "genai",
 			title: "AI Data Support Agent",
 			where: "Telecom provider", role: "Sr Data Scientist", when: "2026",
-			kpi: { v: "4,000+", l: "tables documented by AI" },
+			kpi: { v: "Thousands", l: "of tables documented by AI" },
 			logos: ["bigquery", "vertex", "openai", "nextjs", "typescript"],
 			car: {
 				c: ["No one knew which table held what", "Every data question went to the data team", "No definitions for tables or columns"],
 				a: ["LLMs write a business definition for every table and column", "That semantic layer feeds a RAG agent", "Production Next.js agent behind a security gate"],
-				r: [{ v: "4,000+", l: "tables in the semantic layer" }, { v: "20,000+", l: "columns with AI definitions" }],
+				r: [{ v: "Thousands", l: "of tables in the semantic layer" }, { v: "Every", l: "column with an AI definition" }],
 				n: ["Employees find tables, definitions and refresh schedules on their own"]
 			},
 			diagram: {
@@ -302,18 +302,18 @@ window.PORTFOLIO = {
 			id: "merchant-unifier", cat: "ml",
 			title: "Merchant Name Unifier",
 			where: "Fintech · Corporate cards", role: "Data Scientist", when: "2025–26",
-			kpi: { v: "3M", l: "merchant names unified" },
+			kpi: { v: "Millions", l: "of merchant names unified" },
 			logos: ["python", "huggingface", "sklearn", "databricks"],
 			car: {
 				c: ["One merchant, many names: AMAZON MX, AMAZON.COM*2K4X9…", "No way to measure true market share"],
 				a: ["Regex cleaning", "Hugging Face embeddings", "DBSCAN groups names of the same merchant", "n-grams pick the unified name"],
-				r: [{ v: "3M", l: "names processed" }, { v: "1", l: "unified merchant catalog" }],
+				r: [{ v: "Millions", l: "of names processed" }, { v: "1", l: "unified merchant catalog" }],
 				n: ["Enables market-share analysis and merchant-restricted cards"]
 			},
 			diagram: {
 				zones: [
 					{ t: "Databricks", stages: [
-						{ t: "Raw", n: [{ i: "database", l: "3M raw names" }] },
+						{ t: "Raw", n: [{ i: "database", l: "Raw merchant names" }] },
 						{ t: "Clean", n: [{ i: "regex", l: "Regex" }] },
 						{ t: "Embed", n: [{ i: "huggingface", l: "Embeddings" }] },
 						{ t: "Cluster", n: [{ i: "boxes", l: "DBSCAN" }] },
@@ -327,12 +327,12 @@ window.PORTFOLIO = {
 			id: "unit-economics-mart", cat: "apps",
 			title: "Client-Level P&L Data Mart",
 			where: "Fintech · Corporate cards", role: "Data Scientist", when: "2025–26",
-			kpi: { v: "10,000", l: "client P&Ls a month" },
+			kpi: { v: "80+", l: "sources in one client P&L pipeline" },
 			logos: ["databricks", "sql", "python"],
 			car: {
 				c: ["Client profitability spread across many systems", "Reported by hand"],
 				a: ["One Databricks pipeline over 80+ sources", "POS transactions, costs, revenue and ROI", "A monthly P&L for every client"],
-				r: [{ v: "80+", l: "sources consolidated" }, { v: "10,000", l: "client P&Ls a month" }],
+				r: [{ v: "80+", l: "sources consolidated" }, { v: "Monthly", l: "P&L for every client" }],
 				n: ["One pipeline replaces manual reports"]
 			},
 			diagram: {
@@ -372,12 +372,12 @@ window.PORTFOLIO = {
 			id: "geospatial", cat: "optim",
 			title: "Geospatial Campaign Attribution",
 			where: "Telecom provider", role: "Data Scientist", when: "2024",
-			kpi: { v: "~30k", l: "sales checked against seller routes" },
+			kpi: { v: "GPS", l: "sales matched to seller routes" },
 			logos: ["python", "geopandas", "presto", "tableau"],
 			car: {
-				c: ["~100 sellers handing out flyers door to door", "Did the campaign really sell: scale it or stop it?"],
-				a: ["100 m buffers around 100k+ GPS points", "Daily coverage area per seller", "Spatial join with ~30k geolocated sales, 15-day window"],
-				r: [{ v: "100k+", l: "GPS points" }, { v: "~30k", l: "geolocated sales" }, { v: "15 d", l: "attribution window" }],
+				c: ["Sellers handing out flyers door to door", "Did the campaign really sell: scale it or stop it?"],
+				a: ["100 m buffers around seller GPS points", "Daily coverage area per seller", "Spatial join with geolocated sales, 15-day window"],
+				r: [{ v: "GPS", l: "seller routes tracked" }, { v: "Sales", l: "geolocated against routes" }, { v: "15 d", l: "attribution window" }],
 				n: ["Tableau dashboard to decide: scale or stop"]
 			},
 			diagram: {
@@ -400,7 +400,7 @@ window.PORTFOLIO = {
 			kpi: { v: "3,500", l: "stores · 8 distribution centers" },
 			logos: ["python", "sklearn", "osrm", "ortools", "pandas"],
 			car: {
-				c: ["Canadian food manufacturer: 8 DCs, 3,500 stores", "Which DC should supply which store, at the lowest cost?"],
+				c: ["Food manufacturer: 8 DCs, 3,500 stores", "Which DC should supply which store, at the lowest cost?"],
 				a: ["K-Means store clusters sized to truck limits", "OSRM driving distances and times", "OR-Tools TSP routes", "Cost-to-serve and what-if scenarios"],
 				r: [{ v: "3,500", l: "stores mapped" }, { v: "8", l: "distribution centers" }],
 				n: ["New supply plan cheaper than the baseline: thousands of dollars saved"]
