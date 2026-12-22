@@ -109,7 +109,7 @@ window.PORTFOLIO = {
 		{
 			id: "telecom-sr", title: "Sr Data Scientist", org: "Telecom provider (Internet & TV)", i: "radio-tower",
 			start: "2026-06", end: null, place: "Buenos Aires · Hybrid",
-			points: ["AI data support agent over the whole data warehouse", "AI auditor for ~10k sales calls a night"],
+			points: ["AI data support agent over the whole data warehouse", "AI auditor for thousands of sales calls a night"],
 			projects: ["data-support-agent", "call-audit-ai"]
 		},
 		{
@@ -162,12 +162,12 @@ window.PORTFOLIO = {
 			id: "call-audit-ai", featured: true, cat: "genai",
 			title: "AI Sales Call Auditor",
 			where: "Telecom provider", role: "Sr Data Scientist", when: "2026",
-			kpi: { v: "~10k", l: "calls audited every night" },
+			kpi: { v: "Thousands", l: "of calls audited every night" },
 			logos: ["whisperx", "h100", "gemini", "vertex", "bigquery", "nextjs", "cloudrun"],
 			car: {
-				c: ["Several outsourced sales vendors, thousands of calls", "Manual audits covered only a tiny sample of calls", "~15 min of audio per call"],
+				c: ["Several outsourced sales vendors, every call recorded", "Manual audits covered only a tiny sample of calls", "~15 min of audio per call"],
 				a: ["Nightly transcription on an on-prem GPU", "Card data masked before storage", "Gemini scores each call against the sales scorecard", "Dashboard from vendor down to the single call"],
-				r: [{ v: "~10k", l: "calls transcribed per night" }, { v: "Cents", l: "per audited call" }],
+				r: [{ v: "Thousands", l: "of calls transcribed per night" }, { v: "Cents", l: "per audited call" }],
 				n: ["Every rejected call states why", "Complete visibility for the sales team."]
 			},
 			diagram: {
@@ -220,12 +220,12 @@ window.PORTFOLIO = {
 			id: "data-support-agent", featured: true, cat: "genai",
 			title: "AI Data Support Agent",
 			where: "Telecom provider", role: "Sr Data Scientist", when: "2026",
-			kpi: { v: "Thousands", l: "of tables documented by AI" },
+			kpi: { v: "100%", l: "of the tables documented by AI" },
 			logos: ["bigquery", "vertex", "openai", "nextjs", "typescript"],
 			car: {
 				c: ["No one knew which table held what", "Every data question went to the data team", "No definitions for tables or columns"],
 				a: ["LLMs write a business definition for every table and column", "That semantic layer feeds a RAG agent", "Production Next.js agent behind a security gate"],
-				r: [{ v: "Thousands", l: "of tables in the semantic layer" }, { v: "Every", l: "column with an AI definition" }],
+				r: [{ v: "100%", l: "of the tables in the semantic layer" }, { v: "Every", l: "column with an AI definition" }],
 				n: ["Employees find tables, definitions and refresh schedules on their own"]
 			},
 			diagram: {
