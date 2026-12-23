@@ -38,7 +38,9 @@
 		const pr = P.profile;
 		$("#hero-name").textContent = pr.name;
 		$("#hero-role").textContent = pr.role;
-		const years = new Date().getFullYear() - pr.experienceStartYear + 1;
+		const [sy, sm] = pr.experienceStart.split("-").map(Number);
+		const now = new Date();
+		const years = now.getFullYear() - sy - (now.getMonth() + 1 < sm ? 1 : 0);
 		$("#hero-pitch").textContent = pr.pitch.replace("{years}", years);
 		$("#hero-facts").innerHTML = pr.facts.map((f) => `<li>${icon(f.i)}<span>${esc(f.t)}</span></li>`).join("");
 		const contact = `

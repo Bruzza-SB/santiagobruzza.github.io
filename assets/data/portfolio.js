@@ -15,7 +15,7 @@ window.PORTFOLIO = {
 		name: "Santiago Bruzza",
 		role: "Senior Data Scientist",
 		pitch: "Senior Data Scientist and Industrial Engineer with {years}+ years of experience shipping AI agents, LLM-powered workflows and ML models to production in telecom and fintech, across marketing, sales, customer experience, finance and risk.",
-		experienceStartYear: 2021,
+		experienceStart: "2021-05",
 		email: "bruzza.sb@gmail.com",
 		phone: "+54 9 11 5975 9988",
 		whatsapp: "https://wa.me/5491159759988",
